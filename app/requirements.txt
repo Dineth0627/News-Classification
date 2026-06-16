@@ -1,0 +1,13 @@
+streamlit>=1.27.0
+transformers
+torch>=2.0.0
+pandas
+numpy
+openpyxl
+nltk
+wordcloud
+matplotlib
+textblob
+plotly
+Pillow
+scikit-learn
